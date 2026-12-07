@@ -1,0 +1,508 @@
+flight,flight_id,pass_index,list_index,version,inner_km,outer_km,crl_flag,tdr_flag,note
+P3_20210812H1_1003_1026_pass_0.nc,20210812H1,0,0,exclusive,,,none,none,flight not in version
+P3_20210812H1_1003_1026_pass_0.nc,20210812H1,0,0,inclusive,,,none,none,flight not in version
+P3_20210812H1_1003_1026_pass_0.nc,20210812H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20210812H1_1026_1034_pass_1.nc,20210812H1,1,1,exclusive,,,none,none,flight not in version
+P3_20210812H1_1026_1034_pass_1.nc,20210812H1,1,1,inclusive,,,none,none,flight not in version
+P3_20210812H1_1026_1034_pass_1.nc,20210812H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20210812H1_1050_1107_pass_2.nc,20210812H1,2,2,exclusive,,,partial,none,flight not in version
+P3_20210812H1_1050_1107_pass_2.nc,20210812H1,2,2,inclusive,,,partial,none,flight not in version
+P3_20210812H1_1050_1107_pass_2.nc,20210812H1,2,2,inclusive_abl,,,partial,none,flight not in version
+P3_20210812H1_1107_1144_pass_3.nc,20210812H1,3,3,exclusive,,,none,none,flight not in version
+P3_20210812H1_1107_1144_pass_3.nc,20210812H1,3,3,inclusive,,,none,none,flight not in version
+P3_20210812H1_1107_1144_pass_3.nc,20210812H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20210812H1_1215_1239_pass_4.nc,20210812H1,4,4,exclusive,,,none,none,flight not in version
+P3_20210812H1_1215_1239_pass_4.nc,20210812H1,4,4,inclusive,,,none,none,flight not in version
+P3_20210812H1_1215_1239_pass_4.nc,20210812H1,4,4,inclusive_abl,,,none,none,flight not in version
+P3_20210812H1_1239_1258_pass_5.nc,20210812H1,5,5,exclusive,,,none,none,flight not in version
+P3_20210812H1_1239_1258_pass_5.nc,20210812H1,5,5,inclusive,,,none,none,flight not in version
+P3_20210812H1_1239_1258_pass_5.nc,20210812H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20210812H2_2141_2212_pass_0.nc,20210812H2,0,0,exclusive,,,none,none,flight not in version
+P3_20210812H2_2141_2212_pass_0.nc,20210812H2,0,0,inclusive,,,none,none,flight not in version
+P3_20210812H2_2141_2212_pass_0.nc,20210812H2,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20210812H2_2212_2225_pass_1.nc,20210812H2,1,1,exclusive,,,none,none,flight not in version
+P3_20210812H2_2212_2225_pass_1.nc,20210812H2,1,1,inclusive,,,none,none,flight not in version
+P3_20210812H2_2212_2225_pass_1.nc,20210812H2,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20210812H2_2259_2327_pass_2.nc,20210812H2,2,2,exclusive,,,none,none,flight not in version
+P3_20210812H2_2259_2327_pass_2.nc,20210812H2,2,2,inclusive,,,none,none,flight not in version
+P3_20210812H2_2259_2327_pass_2.nc,20210812H2,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20210812H2_2327_2355_pass_3.nc,20210812H2,3,3,exclusive,,,none,none,flight not in version
+P3_20210812H2_2327_2355_pass_3.nc,20210812H2,3,3,inclusive,,,none,none,flight not in version
+P3_20210812H2_2327_2355_pass_3.nc,20210812H2,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20210813H1_0918_1006_pass_0.nc,20210813H1,0,0,exclusive,,,none,none,flight not in version
+P3_20210813H1_0918_1006_pass_0.nc,20210813H1,0,0,inclusive,,,none,none,flight not in version
+P3_20210813H1_0918_1006_pass_0.nc,20210813H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20210813H1_1006_1016_pass_1.nc,20210813H1,1,1,exclusive,,,none,none,flight not in version
+P3_20210813H1_1006_1016_pass_1.nc,20210813H1,1,1,inclusive,,,none,none,flight not in version
+P3_20210813H1_1006_1016_pass_1.nc,20210813H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20210813H1_1036_1105_pass_2.nc,20210813H1,2,2,exclusive,,,none,none,flight not in version
+P3_20210813H1_1036_1105_pass_2.nc,20210813H1,2,2,inclusive,,,none,none,flight not in version
+P3_20210813H1_1036_1105_pass_2.nc,20210813H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20210813H1_1107_1136_pass_3.nc,20210813H1,3,3,exclusive,,,none,none,flight not in version
+P3_20210813H1_1107_1136_pass_3.nc,20210813H1,3,3,inclusive,,,none,none,flight not in version
+P3_20210813H1_1107_1136_pass_3.nc,20210813H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20210816H1_1042_1060_pass_0.nc,20210816H1,0,0,exclusive,,,partial,partial,flight not in version
+P3_20210816H1_1042_1060_pass_0.nc,20210816H1,0,0,inclusive,,,partial,partial,flight not in version
+P3_20210816H1_1042_1060_pass_0.nc,20210816H1,0,0,inclusive_abl,,,partial,partial,flight not in version
+P3_20210816H1_1060_1128_pass_1.nc,20210816H1,1,1,exclusive,,,none,none,flight not in version
+P3_20210816H1_1060_1128_pass_1.nc,20210816H1,1,1,inclusive,,,none,none,flight not in version
+P3_20210816H1_1060_1128_pass_1.nc,20210816H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20210816H1_1157_1216_pass_2.nc,20210816H1,2,2,exclusive,,,none,none,flight not in version
+P3_20210816H1_1157_1216_pass_2.nc,20210816H1,2,2,inclusive,,,none,none,flight not in version
+P3_20210816H1_1157_1216_pass_2.nc,20210816H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20210816H1_1216_1235_pass_3.nc,20210816H1,3,3,exclusive,,,none,none,flight not in version
+P3_20210816H1_1216_1235_pass_3.nc,20210816H1,3,3,inclusive,,,none,none,flight not in version
+P3_20210816H1_1216_1235_pass_3.nc,20210816H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20210817H1_0950_1012_pass_0.nc,20210817H1,0,0,exclusive,,,partial,none,flight not in version
+P3_20210817H1_0950_1012_pass_0.nc,20210817H1,0,0,inclusive,,,partial,none,flight not in version
+P3_20210817H1_0950_1012_pass_0.nc,20210817H1,0,0,inclusive_abl,,,partial,none,flight not in version
+P3_20210817H1_1012_1036_pass_1.nc,20210817H1,1,1,exclusive,,,none,none,flight not in version
+P3_20210817H1_1012_1036_pass_1.nc,20210817H1,1,1,inclusive,,,none,none,flight not in version
+P3_20210817H1_1012_1036_pass_1.nc,20210817H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20210817H1_1107_1125_pass_2.nc,20210817H1,2,2,exclusive,,,none,none,flight not in version
+P3_20210817H1_1107_1125_pass_2.nc,20210817H1,2,2,inclusive,,,none,none,flight not in version
+P3_20210817H1_1107_1125_pass_2.nc,20210817H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20210817H1_1125_1136_pass_3.nc,20210817H1,3,3,exclusive,,,none,none,flight not in version
+P3_20210817H1_1125_1136_pass_3.nc,20210817H1,3,3,inclusive,,,none,none,flight not in version
+P3_20210817H1_1125_1136_pass_3.nc,20210817H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20210817H1_1246_1253_pass_4.nc,20210817H1,4,4,exclusive,,,none,none,flight not in version
+P3_20210817H1_1246_1253_pass_4.nc,20210817H1,4,4,inclusive,,,none,none,flight not in version
+P3_20210817H1_1246_1253_pass_4.nc,20210817H1,4,4,inclusive_abl,,,none,none,flight not in version
+P3_20210817H1_1253_1258_pass_5.nc,20210817H1,5,5,exclusive,,,none,none,flight not in version
+P3_20210817H1_1253_1258_pass_5.nc,20210817H1,5,5,inclusive,,,none,none,flight not in version
+P3_20210817H1_1253_1258_pass_5.nc,20210817H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20210818H1_2125_2152_pass_0.nc,20210818H1,0,0,exclusive,8.30,11.40,multiple,single,
+P3_20210818H1_2125_2152_pass_0.nc,20210818H1,0,0,inclusive,15.72,23.44,multiple,single,
+P3_20210818H1_2125_2152_pass_0.nc,20210818H1,0,0,inclusive_abl,0.39,23.44,multiple,single,
+P3_20210818H1_2152_2224_pass_1.nc,20210818H1,1,1,exclusive,,,multiple,multiple,no limits entered
+P3_20210818H1_2152_2224_pass_1.nc,20210818H1,1,1,inclusive,37.06,41.23,multiple,multiple,
+P3_20210818H1_2152_2224_pass_1.nc,20210818H1,1,1,inclusive_abl,7.30,17.66,multiple,multiple,
+P3_20210818H1_2250_2310_pass_2.nc,20210818H1,2,2,exclusive,,,single,single,no limits entered
+P3_20210818H1_2250_2310_pass_2.nc,20210818H1,2,2,inclusive,31.16,34.36,single,single,
+P3_20210818H1_2250_2310_pass_2.nc,20210818H1,2,2,inclusive_abl,65.40,71.99,single,single,
+P3_20210818H1_2317_2339_pass_3.nc,20210818H1,3,3,exclusive,,,single,single,no limits entered
+P3_20210818H1_2317_2339_pass_3.nc,20210818H1,3,3,inclusive,21.84,23.67,single,single,
+P3_20210818H1_2317_2339_pass_3.nc,20210818H1,3,3,inclusive_abl,21.84,23.67,single,single,
+P3_20210818H1_2401_2423_pass_4.nc,20210818H1,4,4,exclusive,2.64,14.67,single,multiple,
+P3_20210818H1_2401_2423_pass_4.nc,20210818H1,4,4,inclusive,2.64,20.64,single,multiple,
+P3_20210818H1_2401_2423_pass_4.nc,20210818H1,4,4,inclusive_abl,2.64,20.64,single,multiple,
+P3_20210818H1_2423_2442_pass_5.nc,20210818H1,5,5,exclusive,18.33,34.88,single,multiple,
+P3_20210818H1_2423_2442_pass_5.nc,20210818H1,5,5,inclusive,18.33,34.88,single,multiple,
+P3_20210818H1_2423_2442_pass_5.nc,20210818H1,5,5,inclusive_abl,18.33,34.88,single,multiple,
+P3_20210819H1_2150_2205_pass_0.nc,20210819H1,0,0,exclusive,,,partial,partial,flight not in version
+P3_20210819H1_2150_2205_pass_0.nc,20210819H1,0,0,inclusive,32.93,42.74,partial,partial,
+P3_20210819H1_2150_2205_pass_0.nc,20210819H1,0,0,inclusive_abl,24.36,42.74,partial,partial,
+P3_20210819H1_2205_2224_pass_1.nc,20210819H1,1,1,exclusive,,,none,partial,flight not in version
+P3_20210819H1_2205_2224_pass_1.nc,20210819H1,1,1,inclusive,,,none,partial,no limits entered
+P3_20210819H1_2205_2224_pass_1.nc,20210819H1,1,1,inclusive_abl,10.55,11.95,none,partial,
+P3_20210819H1_2240_2255_pass_2.nc,20210819H1,2,2,exclusive,,,none,partial,flight not in version
+P3_20210819H1_2240_2255_pass_2.nc,20210819H1,2,2,inclusive,51.68,70.39,none,partial,
+P3_20210819H1_2240_2255_pass_2.nc,20210819H1,2,2,inclusive_abl,51.68,70.39,none,partial,
+P3_20210819H1_2255_2311_pass_3.nc,20210819H1,3,3,exclusive,,,none,none,flight not in version
+P3_20210819H1_2255_2311_pass_3.nc,20210819H1,3,3,inclusive,,,none,none,no limits entered
+P3_20210819H1_2255_2311_pass_3.nc,20210819H1,3,3,inclusive_abl,20.84,70.64,none,none,
+P3_20210819H1_2344_2410_pass_4.nc,20210819H1,4,4,exclusive,,,single,single,flight not in version
+P3_20210819H1_2344_2410_pass_4.nc,20210819H1,4,4,inclusive,40.00,57.50,single,single,
+P3_20210819H1_2344_2410_pass_4.nc,20210819H1,4,4,inclusive_abl,29.96,54.62,single,single,
+P3_20210819H1_2410_2425_pass_5.nc,20210819H1,5,5,exclusive,,,single,single,flight not in version
+P3_20210819H1_2410_2425_pass_5.nc,20210819H1,5,5,inclusive,20.88,31.67,single,single,
+P3_20210819H1_2410_2425_pass_5.nc,20210819H1,5,5,inclusive_abl,20.88,31.67,single,single,
+P3_20210820H1_2137_2153_pass_0.nc,20210820H1,0,0,exclusive,,,single,partial,flight not in version
+P3_20210820H1_2137_2153_pass_0.nc,20210820H1,0,0,inclusive,12.38,37.08,single,partial,
+P3_20210820H1_2137_2153_pass_0.nc,20210820H1,0,0,inclusive_abl,12.38,37.08,single,partial,
+P3_20210820H1_2153_2224_pass_1.nc,20210820H1,1,1,exclusive,,,none,none,flight not in version
+P3_20210820H1_2153_2224_pass_1.nc,20210820H1,1,1,inclusive,,,none,none,no limits entered
+P3_20210820H1_2153_2224_pass_1.nc,20210820H1,1,1,inclusive_abl,,,none,none,no limits entered
+P3_20210820H1_2251_2318_pass_2.nc,20210820H1,2,2,exclusive,,,none,none,flight not in version
+P3_20210820H1_2251_2318_pass_2.nc,20210820H1,2,2,inclusive,,,none,none,no limits entered
+P3_20210820H1_2251_2318_pass_2.nc,20210820H1,2,2,inclusive_abl,,,none,none,no limits entered
+P3_20210820H1_2318_2346_pass_3.nc,20210820H1,3,3,exclusive,,,multiple,single,flight not in version
+P3_20210820H1_2318_2346_pass_3.nc,20210820H1,3,3,inclusive,14.81,28.24,multiple,single,
+P3_20210820H1_2318_2346_pass_3.nc,20210820H1,3,3,inclusive_abl,14.81,28.24,multiple,single,
+P3_20210820H1_2411_2432_pass_4.nc,20210820H1,4,4,exclusive,,,none,none,flight not in version
+P3_20210820H1_2411_2432_pass_4.nc,20210820H1,4,4,inclusive,,,none,none,no limits entered
+P3_20210820H1_2411_2432_pass_4.nc,20210820H1,4,4,inclusive_abl,,,none,none,no limits entered
+P3_20210820H1_2432_2447_pass_5.nc,20210820H1,5,5,exclusive,,,none,none,flight not in version
+P3_20210820H1_2432_2447_pass_5.nc,20210820H1,5,5,inclusive,,,none,none,no limits entered
+P3_20210820H1_2432_2447_pass_5.nc,20210820H1,5,5,inclusive_abl,,,none,none,no limits entered
+P3_20210821H2_2157_2232_pass_0.nc,20210821H2,0,0,exclusive,,,multiple,single,no limits entered
+P3_20210821H2_2157_2232_pass_0.nc,20210821H2,0,0,inclusive,24.74,27.56,multiple,single,confirmed 24.74 by user; old pickle had 20.51 (script edited after pickle); data wraparound on this pass
+P3_20210821H2_2157_2232_pass_0.nc,20210821H2,0,0,inclusive_abl,7.50,15.08,multiple,single,
+P3_20210821H2_2235_2259_pass_1.nc,20210821H2,1,1,exclusive,38.47,45.91,single,single,
+P3_20210821H2_2235_2259_pass_1.nc,20210821H2,1,1,inclusive,38.47,45.91,single,single,
+P3_20210821H2_2235_2259_pass_1.nc,20210821H2,1,1,inclusive_abl,38.47,45.91,single,single,
+P3_20210821H2_2322_2345_pass_2.nc,20210821H2,2,2,exclusive,,,partial,partial,no limits entered
+P3_20210821H2_2322_2345_pass_2.nc,20210821H2,2,2,inclusive,2.96,6.57,partial,partial,
+P3_20210821H2_2322_2345_pass_2.nc,20210821H2,2,2,inclusive_abl,2.96,6.57,partial,partial,
+P3_20210821H2_2345_2418_pass_3.nc,20210821H2,3,3,exclusive,17.63,32.56,single,single,
+P3_20210821H2_2345_2418_pass_3.nc,20210821H2,3,3,inclusive,17.63,32.56,single,single,
+P3_20210821H2_2345_2418_pass_3.nc,20210821H2,3,3,inclusive_abl,6.42,32.56,single,single,
+P3_20210821H2_2524_2557_pass_4.nc,20210821H2,4,4,exclusive,19.43,24.69,single,single,
+P3_20210821H2_2524_2557_pass_4.nc,20210821H2,4,4,inclusive,19.43,24.69,single,single,
+P3_20210821H2_2524_2557_pass_4.nc,20210821H2,4,4,inclusive_abl,13.82,24.69,single,single,
+P3_20210821H2_2557_2620_pass_5.nc,20210821H2,5,5,exclusive,11.93,32.24,single,single,
+P3_20210821H2_2557_2620_pass_5.nc,20210821H2,5,5,inclusive,11.93,32.24,single,single,
+P3_20210821H2_2557_2620_pass_5.nc,20210821H2,5,5,inclusive_abl,11.93,32.24,single,single,
+P3_20210827H1_2103_2132_pass_0.nc,20210827H1,0,0,exclusive,8.99,22.10,single,partial,
+P3_20210827H1_2103_2132_pass_0.nc,20210827H1,0,0,inclusive,8.99,23.74,single,partial,
+P3_20210827H1_2103_2132_pass_0.nc,20210827H1,0,0,inclusive_abl,4.19,23.74,single,partial,
+P3_20210827H1_2132_2157_pass_1.nc,20210827H1,1,1,exclusive,,,none,none,no limits entered
+P3_20210827H1_2132_2157_pass_1.nc,20210827H1,1,1,inclusive,,,none,none,no limits entered
+P3_20210827H1_2132_2157_pass_1.nc,20210827H1,1,1,inclusive_abl,,,none,none,no limits entered
+P3_20210827H1_2311_2337_pass_2.nc,20210827H1,2,2,exclusive,25.31,34.10,single,single,
+P3_20210827H1_2311_2337_pass_2.nc,20210827H1,2,2,inclusive,25.31,34.10,single,single,
+P3_20210827H1_2311_2337_pass_2.nc,20210827H1,2,2,inclusive_abl,10.43,34.10,single,single,
+P3_20210827H1_2337_2405_pass_3.nc,20210827H1,3,3,exclusive,10.41,21.94,single,single,
+P3_20210827H1_2337_2405_pass_3.nc,20210827H1,3,3,inclusive,10.41,21.94,single,single,
+P3_20210827H1_2337_2405_pass_3.nc,20210827H1,3,3,inclusive_abl,10.41,21.94,single,single,
+P3_20210827H1_2421_2446_pass_4.nc,20210827H1,4,4,exclusive,,,single,single,no limits entered
+P3_20210827H1_2421_2446_pass_4.nc,20210827H1,4,4,inclusive,8.83,21.12,single,single,
+P3_20210827H1_2421_2446_pass_4.nc,20210827H1,4,4,inclusive_abl,8.83,21.12,single,single,
+P3_20210827H1_2447_2459_pass_5.nc,20210827H1,5,5,exclusive,,,single,single,no limits entered
+P3_20210827H1_2447_2459_pass_5.nc,20210827H1,5,5,inclusive,7.37,24.38,single,single,
+P3_20210827H1_2447_2459_pass_5.nc,20210827H1,5,5,inclusive_abl,7.37,24.38,single,single,
+P3_20210827H1_2613_2644_pass_6.nc,20210827H1,6,6,exclusive,3.96,28.41,single,single,
+P3_20210827H1_2613_2644_pass_6.nc,20210827H1,6,6,inclusive,3.96,28.41,single,single,
+P3_20210827H1_2613_2644_pass_6.nc,20210827H1,6,6,inclusive_abl,3.96,28.41,single,single,
+P3_20210827H1_2644_2709_pass_7.nc,20210827H1,7,7,exclusive,38.89,58.66,single,single,
+P3_20210827H1_2644_2709_pass_7.nc,20210827H1,7,7,inclusive,32.23,58.66,single,single,
+P3_20210827H1_2644_2709_pass_7.nc,20210827H1,7,7,inclusive_abl,32.23,58.66,single,single,
+P3_20210828H1_2042_2113_pass_0.nc,20210828H1,0,0,exclusive,32.27,40.18,single,single,
+P3_20210828H1_2042_2113_pass_0.nc,20210828H1,0,0,inclusive,26.48,40.18,single,single,
+P3_20210828H1_2042_2113_pass_0.nc,20210828H1,0,0,inclusive_abl,26.48,40.18,single,single,
+P3_20210828H1_2114_2140_pass_1.nc,20210828H1,1,1,exclusive,16.46,31.63,single,single,
+P3_20210828H1_2114_2140_pass_1.nc,20210828H1,1,1,inclusive,16.46,31.63,single,single,
+P3_20210828H1_2114_2140_pass_1.nc,20210828H1,1,1,inclusive_abl,16.46,37.67,single,single,
+P3_20210829H1_1818_1901_pass_0.nc,20210829H1,0,0,exclusive,0.36,11.68,single,single,
+P3_20210829H1_1818_1901_pass_0.nc,20210829H1,0,0,inclusive,0.36,11.68,single,single,
+P3_20210829H1_1818_1901_pass_0.nc,20210829H1,0,0,inclusive_abl,0.36,11.68,single,single,
+P3_20210829H1_1901_1924_pass_1.nc,20210829H1,1,1,exclusive,1.11,4.22,multiple,single,
+P3_20210829H1_1901_1924_pass_1.nc,20210829H1,1,1,inclusive,7.27,14.10,multiple,single,
+P3_20210829H1_1901_1924_pass_1.nc,20210829H1,1,1,inclusive_abl,1.11,14.10,multiple,single,
+P3_20210925H1_2144_2207_pass_0.nc,20210925H1,0,0,exclusive,,,single,partial,no limits entered
+P3_20210925H1_2144_2207_pass_0.nc,20210925H1,0,0,inclusive,,,single,partial,no limits entered
+P3_20210925H1_2144_2207_pass_0.nc,20210925H1,0,0,inclusive_abl,,,single,partial,no limits entered
+P3_20210926H1_2212_2237_pass_0.nc,20210926H1,0,0,exclusive,1.13,4.14,partial,single,
+P3_20210926H1_2212_2237_pass_0.nc,20210926H1,0,0,inclusive,1.13,4.14,partial,single,
+P3_20210926H1_2212_2237_pass_0.nc,20210926H1,0,0,inclusive_abl,1.13,4.14,partial,single,
+P3_20210926H1_2237_2301_pass_1.nc,20210926H1,1,1,exclusive,11.04,13.48,multiple,single,
+P3_20210926H1_2237_2301_pass_1.nc,20210926H1,1,1,inclusive,23.96,27.85,multiple,single,
+P3_20210926H1_2237_2301_pass_1.nc,20210926H1,1,1,inclusive_abl,1.10,13.48,multiple,single,
+P3_20210926H1_2327_2351_pass_2.nc,20210926H1,2,2,exclusive,0.72,3.52,single,single,
+P3_20210926H1_2327_2351_pass_2.nc,20210926H1,2,2,inclusive,0.72,3.52,single,single,
+P3_20210926H1_2327_2351_pass_2.nc,20210926H1,2,2,inclusive_abl,0.72,3.52,single,single,
+P3_20210926H1_2351_2414_pass_3.nc,20210926H1,3,3,exclusive,18.79,25.41,single,single,
+P3_20210926H1_2351_2414_pass_3.nc,20210926H1,3,3,inclusive,12.31,25.41,single,single,
+P3_20210926H1_2351_2414_pass_3.nc,20210926H1,3,3,inclusive_abl,12.31,25.41,single,single,
+P3_20210926H1_2436_2457_pass_4.nc,20210926H1,4,4,exclusive,33.48,41.33,partial,single,
+P3_20210926H1_2436_2457_pass_4.nc,20210926H1,4,4,inclusive,34.50,44.58,partial,single,
+P3_20210926H1_2436_2457_pass_4.nc,20210926H1,4,4,inclusive_abl,23.90,44.58,partial,single,
+P3_20210926H1_2457_2529_pass_5.nc,20210926H1,5,5,exclusive,,,none,single,no limits entered
+P3_20210926H1_2457_2529_pass_5.nc,20210926H1,5,5,inclusive,2.23,6.67,none,single,
+P3_20210926H1_2457_2529_pass_5.nc,20210926H1,5,5,inclusive_abl,2.23,6.67,none,single,
+P3_20210927H1_2136_2206_pass_0.nc,20210927H1,0,0,exclusive,5.91,26.73,single,multiple,
+P3_20210927H1_2136_2206_pass_0.nc,20210927H1,0,0,inclusive,6.67,26.73,single,multiple,
+P3_20210927H1_2136_2206_pass_0.nc,20210927H1,0,0,inclusive_abl,5.91,26.73,single,multiple,
+P3_20210927H1_2254_2320_pass_1.nc,20210927H1,1,1,exclusive,3.28,5.68,multiple,single,
+P3_20210927H1_2254_2320_pass_1.nc,20210927H1,1,1,inclusive,15.72,22.80,multiple,single,
+P3_20210927H1_2254_2320_pass_1.nc,20210927H1,1,1,inclusive_abl,15.72,22.80,multiple,single,
+P3_20210927H1_2320_2347_pass_2.nc,20210927H1,2,2,exclusive,21.91,34.43,single,single,
+P3_20210927H1_2320_2347_pass_2.nc,20210927H1,2,2,inclusive,21.91,31.43,single,single,
+P3_20210927H1_2320_2347_pass_2.nc,20210927H1,2,2,inclusive_abl,21.91,34.43,single,single,
+P3_20210927H1_2410_2434_pass_3.nc,20210927H1,3,3,exclusive,12.83,20.95,single,single,
+P3_20210927H1_2410_2434_pass_3.nc,20210927H1,3,3,inclusive,10.11,20.95,single,single,
+P3_20210927H1_2410_2434_pass_3.nc,20210927H1,3,3,inclusive_abl,10.11,20.95,single,single,
+P3_20210927H1_2434_2505_pass_4.nc,20210927H1,4,4,exclusive,4.43,10.61,single,single,
+P3_20210927H1_2434_2505_pass_4.nc,20210927H1,4,4,inclusive,4.43,10.61,single,single,
+P3_20210927H1_2434_2505_pass_4.nc,20210927H1,4,4,inclusive_abl,4.43,10.61,single,single,
+P3_20210929H2_2112_2137_pass_0.nc,20210929H2,0,0,exclusive,21.59,29.17,single,single,
+P3_20210929H2_2112_2137_pass_0.nc,20210929H2,0,0,inclusive,18.72,29.17,single,single,
+P3_20210929H2_2112_2137_pass_0.nc,20210929H2,0,0,inclusive_abl,18.72,29.17,single,single,
+P3_20210929H2_2138_2205_pass_1.nc,20210929H2,1,1,exclusive,23.89,33.58,single,single,
+P3_20210929H2_2138_2205_pass_1.nc,20210929H2,1,1,inclusive,23.89,33.58,single,single,
+P3_20210929H2_2138_2205_pass_1.nc,20210929H2,1,1,inclusive_abl,23.89,33.58,single,single,
+P3_20210929H2_2224_2250_pass_2.nc,20210929H2,2,2,exclusive,,,multiple,single,no limits entered
+P3_20210929H2_2224_2250_pass_2.nc,20210929H2,2,2,inclusive,7.97,19.00,multiple,single,
+P3_20210929H2_2224_2250_pass_2.nc,20210929H2,2,2,inclusive_abl,7.97,19.00,multiple,single,
+P3_20210929H2_2250_2317_pass_3.nc,20210929H2,3,3,exclusive,26.85,32.60,single,single,
+P3_20210929H2_2250_2317_pass_3.nc,20210929H2,3,3,inclusive,19.32,32.60,single,single,
+P3_20210929H2_2250_2317_pass_3.nc,20210929H2,3,3,inclusive_abl,19.32,32.60,single,single,
+P3_20210929H2_2337_2403_pass_4.nc,20210929H2,4,4,exclusive,,,multiple,single,no limits entered
+P3_20210929H2_2337_2403_pass_4.nc,20210929H2,4,4,inclusive,19.06,22.28,multiple,single,
+P3_20210929H2_2337_2403_pass_4.nc,20210929H2,4,4,inclusive_abl,19.06,22.28,multiple,single,
+P3_20210929H2_2551_2610_pass_6.nc,20210929H2,6,5,exclusive,25.93,29.33,single,single,
+P3_20210929H2_2551_2610_pass_6.nc,20210929H2,6,5,inclusive,25.93,29.33,single,single,
+P3_20210929H2_2551_2610_pass_6.nc,20210929H2,6,5,inclusive_abl,25.93,29.33,single,single,
+P3_20220901H1_0842_0913_pass_0.nc,20220901H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220901H1_0842_0913_pass_0.nc,20220901H1,0,0,inclusive,,,none,none,flight not in version
+P3_20220901H1_0842_0913_pass_0.nc,20220901H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20220901H1_0913_0946_pass_1.nc,20220901H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220901H1_0913_0946_pass_1.nc,20220901H1,1,1,inclusive,,,none,none,flight not in version
+P3_20220901H1_0913_0946_pass_1.nc,20220901H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20220901H1_1011_1031_pass_2.nc,20220901H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220901H1_1011_1031_pass_2.nc,20220901H1,2,2,inclusive,,,none,none,flight not in version
+P3_20220901H1_1011_1031_pass_2.nc,20220901H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20220901H1_1031_1104_pass_3.nc,20220901H1,3,3,exclusive,,,none,none,flight not in version
+P3_20220901H1_1031_1104_pass_3.nc,20220901H1,3,3,inclusive,,,none,none,flight not in version
+P3_20220901H1_1031_1104_pass_3.nc,20220901H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20220901H1_1202_1243_pass_4.nc,20220901H1,4,4,exclusive,,,none,none,flight not in version
+P3_20220901H1_1202_1243_pass_4.nc,20220901H1,4,4,inclusive,,,none,none,flight not in version
+P3_20220901H1_1202_1243_pass_4.nc,20220901H1,4,4,inclusive_abl,,,none,none,flight not in version
+P3_20220901H1_1243_1251_pass_5.nc,20220901H1,5,5,exclusive,,,none,none,flight not in version
+P3_20220901H1_1243_1251_pass_5.nc,20220901H1,5,5,inclusive,,,none,none,flight not in version
+P3_20220901H1_1243_1251_pass_5.nc,20220901H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_0901_0926_pass_0.nc,20220903H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220903H1_0901_0926_pass_0.nc,20220903H1,0,0,inclusive,,,none,none,flight not in version
+P3_20220903H1_0901_0926_pass_0.nc,20220903H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_0926_0940_pass_1.nc,20220903H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220903H1_0926_0940_pass_1.nc,20220903H1,1,1,inclusive,,,none,none,flight not in version
+P3_20220903H1_0926_0940_pass_1.nc,20220903H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_1005_1017_pass_2.nc,20220903H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220903H1_1005_1017_pass_2.nc,20220903H1,2,2,inclusive,,,none,none,flight not in version
+P3_20220903H1_1005_1017_pass_2.nc,20220903H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_1017_1048_pass_3.nc,20220903H1,3,3,exclusive,,,single,single,flight not in version
+P3_20220903H1_1017_1048_pass_3.nc,20220903H1,3,3,inclusive,,,single,single,flight not in version
+P3_20220903H1_1017_1048_pass_3.nc,20220903H1,3,3,inclusive_abl,,,single,single,flight not in version
+P3_20220903H1_1055_1127_pass_4.nc,20220903H1,4,4,exclusive,,,single,single,flight not in version
+P3_20220903H1_1055_1127_pass_4.nc,20220903H1,4,4,inclusive,,,single,single,flight not in version
+P3_20220903H1_1055_1127_pass_4.nc,20220903H1,4,4,inclusive_abl,,,single,single,flight not in version
+P3_20220903H1_1127_1135_pass_5.nc,20220903H1,5,5,exclusive,,,none,none,flight not in version
+P3_20220903H1_1127_1135_pass_5.nc,20220903H1,5,5,inclusive,,,none,none,flight not in version
+P3_20220903H1_1127_1135_pass_5.nc,20220903H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_1137_1144_pass_6.nc,20220903H1,6,6,exclusive,,,none,none,flight not in version
+P3_20220903H1_1137_1144_pass_6.nc,20220903H1,6,6,inclusive,,,none,none,flight not in version
+P3_20220903H1_1137_1144_pass_6.nc,20220903H1,6,6,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_1144_1210_pass_7.nc,20220903H1,7,7,exclusive,,,multiple,single,flight not in version
+P3_20220903H1_1144_1210_pass_7.nc,20220903H1,7,7,inclusive,,,multiple,single,flight not in version
+P3_20220903H1_1144_1210_pass_7.nc,20220903H1,7,7,inclusive_abl,,,multiple,single,flight not in version
+P3_20220903H1_1256_1327_pass_8.nc,20220903H1,8,8,exclusive,,,none,none,flight not in version
+P3_20220903H1_1256_1327_pass_8.nc,20220903H1,8,8,inclusive,,,none,none,flight not in version
+P3_20220903H1_1256_1327_pass_8.nc,20220903H1,8,8,inclusive_abl,,,none,none,flight not in version
+P3_20220903H1_1327_1348_pass_9.nc,20220903H1,9,9,exclusive,,,none,none,flight not in version
+P3_20220903H1_1327_1348_pass_9.nc,20220903H1,9,9,inclusive,,,none,none,flight not in version
+P3_20220903H1_1327_1348_pass_9.nc,20220903H1,9,9,inclusive_abl,,,none,none,flight not in version
+P3_20220904H1_1249_1311_pass_0.nc,20220904H1,0,0,exclusive,,,multiple,none,flight not in version
+P3_20220904H1_1249_1311_pass_0.nc,20220904H1,0,0,inclusive,,,multiple,none,flight not in version
+P3_20220904H1_1249_1311_pass_0.nc,20220904H1,0,0,inclusive_abl,,,multiple,none,flight not in version
+P3_20220904H1_1311_1343_pass_1.nc,20220904H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220904H1_1311_1343_pass_1.nc,20220904H1,1,1,inclusive,,,none,none,flight not in version
+P3_20220904H1_1311_1343_pass_1.nc,20220904H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20220905H1_1013_1028_pass_0.nc,20220905H1,0,0,exclusive,,,single,none,flight not in version
+P3_20220905H1_1013_1028_pass_0.nc,20220905H1,0,0,inclusive,,,single,none,no limits entered
+P3_20220905H1_1013_1028_pass_0.nc,20220905H1,0,0,inclusive_abl,5.54,11.17,single,none,
+P3_20220905H1_1043_1055_pass_1.nc,20220905H1,1,1,exclusive,,,single,none,flight not in version
+P3_20220905H1_1043_1055_pass_1.nc,20220905H1,1,1,inclusive,,,single,none,no limits entered
+P3_20220905H1_1043_1055_pass_1.nc,20220905H1,1,1,inclusive_abl,12.70,29.56,single,none,
+P3_20220905H1_1055_1111_pass_2.nc,20220905H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220905H1_1055_1111_pass_2.nc,20220905H1,2,2,inclusive,,,none,none,no limits entered
+P3_20220905H1_1055_1111_pass_2.nc,20220905H1,2,2,inclusive_abl,,,none,none,no limits entered
+P3_20220905H1_1141_1207_pass_3.nc,20220905H1,3,3,exclusive,,,multiple,multiple,flight not in version
+P3_20220905H1_1141_1207_pass_3.nc,20220905H1,3,3,inclusive,,,multiple,multiple,no limits entered
+P3_20220905H1_1141_1207_pass_3.nc,20220905H1,3,3,inclusive_abl,,,multiple,multiple,no limits entered
+P3_20220905H1_1236_1305_pass_4.nc,20220905H1,4,4,exclusive,,,multiple,multiple,flight not in version
+P3_20220905H1_1236_1305_pass_4.nc,20220905H1,4,4,inclusive,,,multiple,multiple,no limits entered
+P3_20220905H1_1236_1305_pass_4.nc,20220905H1,4,4,inclusive_abl,5.10,18.04,multiple,multiple,
+P3_20220905H1_1306_1308_pass_5.nc,20220905H1,5,5,exclusive,,,none,none,flight not in version
+P3_20220905H1_1306_1308_pass_5.nc,20220905H1,5,5,inclusive,,,none,none,no limits entered
+P3_20220905H1_1306_1308_pass_5.nc,20220905H1,5,5,inclusive_abl,,,none,none,no limits entered
+P3_20220906H1_0919_0948_pass_0.nc,20220906H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220906H1_0919_0948_pass_0.nc,20220906H1,0,0,inclusive,,,none,none,no limits entered
+P3_20220906H1_0919_0948_pass_0.nc,20220906H1,0,0,inclusive_abl,,,none,none,no limits entered
+P3_20220906H1_0948_1006_pass_1.nc,20220906H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220906H1_0948_1006_pass_1.nc,20220906H1,1,1,inclusive,,,none,none,no limits entered
+P3_20220906H1_0948_1006_pass_1.nc,20220906H1,1,1,inclusive_abl,,,none,none,no limits entered
+P3_20220906H1_1059_1118_pass_2.nc,20220906H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220906H1_1059_1118_pass_2.nc,20220906H1,2,2,inclusive,,,none,none,no limits entered
+P3_20220906H1_1059_1118_pass_2.nc,20220906H1,2,2,inclusive_abl,,,none,none,no limits entered
+P3_20220906H1_1118_1143_pass_3.nc,20220906H1,3,3,exclusive,,,none,none,flight not in version
+P3_20220906H1_1118_1143_pass_3.nc,20220906H1,3,3,inclusive,,,none,none,no limits entered
+P3_20220906H1_1118_1143_pass_3.nc,20220906H1,3,3,inclusive_abl,,,none,none,no limits entered
+P3_20220906H1_1203_1223_pass_4.nc,20220906H1,4,4,exclusive,,,multiple,multiple,flight not in version
+P3_20220906H1_1203_1223_pass_4.nc,20220906H1,4,4,inclusive,,,multiple,multiple,no limits entered
+P3_20220906H1_1203_1223_pass_4.nc,20220906H1,4,4,inclusive_abl,,,multiple,multiple,no limits entered
+P3_20220906H1_1224_1248_pass_5.nc,20220906H1,5,5,exclusive,,,multiple,multiple,flight not in version
+P3_20220906H1_1224_1248_pass_5.nc,20220906H1,5,5,inclusive,,,multiple,multiple,no limits entered
+P3_20220906H1_1224_1248_pass_5.nc,20220906H1,5,5,inclusive_abl,,,multiple,multiple,no limits entered
+P3_20220906H1_1303_1329_pass_6.nc,20220906H1,6,6,exclusive,,,multiple,multiple,flight not in version
+P3_20220906H1_1303_1329_pass_6.nc,20220906H1,6,6,inclusive,,,multiple,multiple,no limits entered
+P3_20220906H1_1303_1329_pass_6.nc,20220906H1,6,6,inclusive_abl,62.37,85.53,multiple,multiple,
+P3_20220906H1_1329_1343_pass_7.nc,20220906H1,7,7,exclusive,,,none,none,flight not in version
+P3_20220906H1_1329_1343_pass_7.nc,20220906H1,7,7,inclusive,,,none,none,no limits entered
+P3_20220906H1_1329_1343_pass_7.nc,20220906H1,7,7,inclusive_abl,25.61,48.70,none,none,
+P3_20220908H1_1003_1037_pass_0.nc,20220908H1,0,0,exclusive,,,single,single,no limits entered
+P3_20220908H1_1003_1037_pass_0.nc,20220908H1,0,0,inclusive,,,single,single,no limits entered
+P3_20220908H1_1003_1037_pass_0.nc,20220908H1,0,0,inclusive_abl,,,single,single,no limits entered
+P3_20220908H1_1037_1102_pass_1.nc,20220908H1,1,1,exclusive,,,multiple,single,no limits entered
+P3_20220908H1_1037_1102_pass_1.nc,20220908H1,1,1,inclusive,17.08,31.17,multiple,single,
+P3_20220908H1_1037_1102_pass_1.nc,20220908H1,1,1,inclusive_abl,17.08,31.17,multiple,single,
+P3_20220908H1_1124_1150_pass_2.nc,20220908H1,2,2,exclusive,7.87,22.41,single,single,
+P3_20220908H1_1124_1150_pass_2.nc,20220908H1,2,2,inclusive,7.87,22.41,single,single,
+P3_20220908H1_1124_1150_pass_2.nc,20220908H1,2,2,inclusive_abl,7.87,22.41,single,single,
+P3_20220908H1_1150_1221_pass_3.nc,20220908H1,3,3,exclusive,30.22,44.56,single,single,
+P3_20220908H1_1150_1221_pass_3.nc,20220908H1,3,3,inclusive,36.68,44.56,single,single,
+P3_20220908H1_1150_1221_pass_3.nc,20220908H1,3,3,inclusive_abl,30.22,44.56,single,single,
+P3_20220908H1_1245_1304_pass_4.nc,20220908H1,4,4,exclusive,22.81,33.42,partial,single,
+P3_20220908H1_1245_1304_pass_4.nc,20220908H1,4,4,inclusive,22.81,25.40,partial,single,
+P3_20220908H1_1245_1304_pass_4.nc,20220908H1,4,4,inclusive_abl,22.81,33.42,partial,single,
+P3_20220916H1_1015_1024_pass_0.nc,20220916H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220916H1_1015_1024_pass_0.nc,20220916H1,0,0,inclusive,,,none,none,flight not in version
+P3_20220916H1_1015_1024_pass_0.nc,20220916H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20220916H1_1024_1052_pass_1.nc,20220916H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220916H1_1024_1052_pass_1.nc,20220916H1,1,1,inclusive,,,none,none,flight not in version
+P3_20220916H1_1024_1052_pass_1.nc,20220916H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20220916H1_1139_1144_pass_2.nc,20220916H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220916H1_1139_1144_pass_2.nc,20220916H1,2,2,inclusive,,,none,none,flight not in version
+P3_20220916H1_1139_1144_pass_2.nc,20220916H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20220916H1_1144_1216_pass_3.nc,20220916H1,3,3,exclusive,,,none,none,flight not in version
+P3_20220916H1_1144_1216_pass_3.nc,20220916H1,3,3,inclusive,,,none,none,flight not in version
+P3_20220916H1_1144_1216_pass_3.nc,20220916H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20220916H1_1232_1305_pass_4.nc,20220916H1,4,4,exclusive,,,none,none,flight not in version
+P3_20220916H1_1232_1305_pass_4.nc,20220916H1,4,4,inclusive,,,none,none,flight not in version
+P3_20220916H1_1232_1305_pass_4.nc,20220916H1,4,4,inclusive_abl,,,none,none,flight not in version
+P3_20220916H1_1305_1324_pass_5.nc,20220916H1,5,5,exclusive,,,none,none,flight not in version
+P3_20220916H1_1305_1324_pass_5.nc,20220916H1,5,5,inclusive,,,none,none,flight not in version
+P3_20220916H1_1305_1324_pass_5.nc,20220916H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20220917H1_0905_0931_pass_0.nc,20220917H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220917H1_0905_0931_pass_0.nc,20220917H1,0,0,inclusive,,,none,none,no limits entered
+P3_20220917H1_0905_0931_pass_0.nc,20220917H1,0,0,inclusive_abl,,,none,none,no limits entered
+P3_20220917H1_0931_1006_pass_1.nc,20220917H1,1,1,exclusive,,,single,none,flight not in version
+P3_20220917H1_0931_1006_pass_1.nc,20220917H1,1,1,inclusive,51.78,67.34,single,none,
+P3_20220917H1_0931_1006_pass_1.nc,20220917H1,1,1,inclusive_abl,51.78,67.34,single,none,
+P3_20220917H1_1136_1204_pass_2.nc,20220917H1,2,2,exclusive,,,single,none,flight not in version
+P3_20220917H1_1136_1204_pass_2.nc,20220917H1,2,2,inclusive,,,single,none,no limits entered
+P3_20220917H1_1136_1204_pass_2.nc,20220917H1,2,2,inclusive_abl,,,single,none,no limits entered
+P3_20220917H1_1204_1214_pass_3.nc,20220917H1,3,3,exclusive,,,none,none,flight not in version
+P3_20220917H1_1204_1214_pass_3.nc,20220917H1,3,3,inclusive,,,none,none,no limits entered
+P3_20220917H1_1204_1214_pass_3.nc,20220917H1,3,3,inclusive_abl,,,none,none,no limits entered
+P3_20220918H1_0945_0960_pass_0.nc,20220918H1,0,0,exclusive,11.43,21.41,single,single,
+P3_20220918H1_0945_0960_pass_0.nc,20220918H1,0,0,inclusive,11.43,21.41,single,single,
+P3_20220918H1_0945_0960_pass_0.nc,20220918H1,0,0,inclusive_abl,11.43,21.41,single,single,
+P3_20220918H1_0960_1026_pass_1.nc,20220918H1,1,1,exclusive,19.92,40.24,single,single,
+P3_20220918H1_0960_1026_pass_1.nc,20220918H1,1,1,inclusive,16.78,40.24,single,single,
+P3_20220918H1_0960_1026_pass_1.nc,20220918H1,1,1,inclusive_abl,11.00,40.24,single,single,
+P3_20220918H1_1048_1113_pass_2.nc,20220918H1,2,2,exclusive,13.20,28.05,partial,single,
+P3_20220918H1_1048_1113_pass_2.nc,20220918H1,2,2,inclusive,3.83,28.05,partial,single,
+P3_20220918H1_1048_1113_pass_2.nc,20220918H1,2,2,inclusive_abl,3.83,28.05,partial,single,
+P3_20220918H1_1113_1143_pass_3.nc,20220918H1,3,3,exclusive,24.01,34.19,single,single,
+P3_20220918H1_1113_1143_pass_3.nc,20220918H1,3,3,inclusive,10.01,34.19,single,single,
+P3_20220918H1_1113_1143_pass_3.nc,20220918H1,3,3,inclusive_abl,10.01,34.19,single,single,
+P3_20220918H1_1159_1222_pass_4.nc,20220918H1,4,4,exclusive,26.60,31.20,single,single,
+P3_20220918H1_1159_1222_pass_4.nc,20220918H1,4,4,inclusive,11.08,31.20,single,single,
+P3_20220918H1_1159_1222_pass_4.nc,20220918H1,4,4,inclusive_abl,11.08,31.20,single,single,
+P3_20220918H1_1328_1352_pass_5.nc,20220918H1,5,5,exclusive,,,multiple,single,no limits entered
+P3_20220918H1_1328_1352_pass_5.nc,20220918H1,5,5,inclusive,48.65,52.03,multiple,single,
+P3_20220918H1_1328_1352_pass_5.nc,20220918H1,5,5,inclusive_abl,48.65,52.03,multiple,single,
+P3_20220918H1_1352_1418_pass_6.nc,20220918H1,6,6,exclusive,15.52,24.63,single,single,
+P3_20220918H1_1352_1418_pass_6.nc,20220918H1,6,6,inclusive,15.52,24.63,single,single,
+P3_20220918H1_1352_1418_pass_6.nc,20220918H1,6,6,inclusive_abl,15.52,24.63,single,single,
+P3_20220918H1_1422_1445_pass_7.nc,20220918H1,7,7,exclusive,48.83,50.03,single,single,
+P3_20220918H1_1422_1445_pass_7.nc,20220918H1,7,7,inclusive,47.15,50.03,single,single,
+P3_20220918H1_1422_1445_pass_7.nc,20220918H1,7,7,inclusive_abl,26.08,50.03,single,single,
+P3_20220920H1_1005_1028_pass_0.nc,20220920H1,0,0,exclusive,,,single,multiple,no limits entered
+P3_20220920H1_1005_1028_pass_0.nc,20220920H1,0,0,inclusive,44.49,64.58,single,multiple,
+P3_20220920H1_1005_1028_pass_0.nc,20220920H1,0,0,inclusive_abl,44.49,64.03,single,multiple,
+P3_20220920H1_1028_1054_pass_1.nc,20220920H1,1,1,exclusive,7.00,10.48,single,single,
+P3_20220920H1_1028_1054_pass_1.nc,20220920H1,1,1,inclusive,5.83,10.48,single,single,
+P3_20220920H1_1028_1054_pass_1.nc,20220920H1,1,1,inclusive_abl,3.72,10.48,single,single,
+P3_20220920H1_1056_1126_pass_2.nc,20220920H1,2,2,exclusive,,,multiple,single,no limits entered
+P3_20220920H1_1056_1126_pass_2.nc,20220920H1,2,2,inclusive,16.07,28.42,multiple,single,
+P3_20220920H1_1056_1126_pass_2.nc,20220920H1,2,2,inclusive_abl,16.07,28.42,multiple,single,
+P3_20220920H1_1128_1154_pass_3.nc,20220920H1,3,3,exclusive,3.86,9.18,single,multiple,
+P3_20220920H1_1128_1154_pass_3.nc,20220920H1,3,3,inclusive,3.86,9.18,single,multiple,
+P3_20220920H1_1128_1154_pass_3.nc,20220920H1,3,3,inclusive_abl,3.86,9.18,single,multiple,
+P3_20220920H1_1220_1248_pass_4.nc,20220920H1,4,4,exclusive,12.38,32.87,single,single,
+P3_20220920H1_1220_1248_pass_4.nc,20220920H1,4,4,inclusive,7.83,32.87,single,single,
+P3_20220920H1_1220_1248_pass_4.nc,20220920H1,4,4,inclusive_abl,7.83,32.87,single,single,
+P3_20220920H1_1248_1316_pass_5.nc,20220920H1,5,5,exclusive,,,multiple,multiple,no limits entered
+P3_20220920H1_1248_1316_pass_5.nc,20220920H1,5,5,inclusive,25.50,32.55,multiple,multiple,
+P3_20220920H1_1248_1316_pass_5.nc,20220920H1,5,5,inclusive_abl,25.50,32.55,multiple,multiple,
+P3_20220920H1_1340_1360_pass_6.nc,20220920H1,6,6,exclusive,18.51,21.67,single,single,
+P3_20220920H1_1340_1360_pass_6.nc,20220920H1,6,6,inclusive,16.81,31.56,single,single,
+P3_20220920H1_1340_1360_pass_6.nc,20220920H1,6,6,inclusive_abl,9.36,31.56,single,single,
+P3_20220920H1_1360_1426_pass_7.nc,20220920H1,7,7,exclusive,18.77,32.37,single,single,
+P3_20220920H1_1360_1426_pass_7.nc,20220920H1,7,7,inclusive,12.94,32.37,single,single,
+P3_20220920H1_1360_1426_pass_7.nc,20220920H1,7,7,inclusive_abl,12.94,32.37,single,single,
+P3_20220924H1_1150_1218_pass_0.nc,20220924H1,0,0,exclusive,,,none,none,flight not in version
+P3_20220924H1_1150_1218_pass_0.nc,20220924H1,0,0,inclusive,,,none,none,flight not in version
+P3_20220924H1_1150_1218_pass_0.nc,20220924H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20220924H1_1218_1235_pass_1.nc,20220924H1,1,1,exclusive,,,none,none,flight not in version
+P3_20220924H1_1218_1235_pass_1.nc,20220924H1,1,1,inclusive,,,none,none,flight not in version
+P3_20220924H1_1218_1235_pass_1.nc,20220924H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20220925H1_1025_1048_pass_0.nc,20220925H1,0,0,exclusive,,,single,single,flight not in version
+P3_20220925H1_1025_1048_pass_0.nc,20220925H1,0,0,inclusive,,,single,single,flight not in version
+P3_20220925H1_1025_1048_pass_0.nc,20220925H1,0,0,inclusive_abl,,,single,single,flight not in version
+P3_20220925H1_1048_1112_pass_1.nc,20220925H1,1,1,exclusive,,,partial,multiple,flight not in version
+P3_20220925H1_1048_1112_pass_1.nc,20220925H1,1,1,inclusive,,,partial,multiple,flight not in version
+P3_20220925H1_1048_1112_pass_1.nc,20220925H1,1,1,inclusive_abl,,,partial,multiple,flight not in version
+P3_20220925H1_1137_1159_pass_2.nc,20220925H1,2,2,exclusive,,,none,none,flight not in version
+P3_20220925H1_1137_1159_pass_2.nc,20220925H1,2,2,inclusive,,,none,none,flight not in version
+P3_20220925H1_1137_1159_pass_2.nc,20220925H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20220925H1_1159_1223_pass_3.nc,20220925H1,3,3,exclusive,,,none,none,flight not in version
+P3_20220925H1_1159_1223_pass_3.nc,20220925H1,3,3,inclusive,,,none,none,flight not in version
+P3_20220925H1_1159_1223_pass_3.nc,20220925H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20220926H1_0938_1011_pass_0.nc,20220926H1,0,0,exclusive,19.01,32.49,single,single,
+P3_20220926H1_0938_1011_pass_0.nc,20220926H1,0,0,inclusive,19.01,32.49,single,single,
+P3_20220926H1_0938_1011_pass_0.nc,20220926H1,0,0,inclusive_abl,19.01,32.49,single,single,
+P3_20220926H1_1012_1038_pass_1.nc,20220926H1,1,1,exclusive,,,multiple,single,no limits entered
+P3_20220926H1_1012_1038_pass_1.nc,20220926H1,1,1,inclusive,22.39,34.25,multiple,single,
+P3_20220926H1_1012_1038_pass_1.nc,20220926H1,1,1,inclusive_abl,22.39,34.25,multiple,single,
+P3_20220926H1_1103_1123_pass_2.nc,20220926H1,2,2,exclusive,27.93,29.94,single,single,
+P3_20220926H1_1103_1123_pass_2.nc,20220926H1,2,2,inclusive,27.93,32.67,single,single,
+P3_20220926H1_1103_1123_pass_2.nc,20220926H1,2,2,inclusive_abl,27.93,32.67,single,single,
+P3_20220926H1_1139_1159_pass_3.nc,20220926H1,3,3,exclusive,8.26,14.49,multiple,multiple,
+P3_20220926H1_1139_1159_pass_3.nc,20220926H1,3,3,inclusive,18.31,27.59,multiple,multiple,
+P3_20220926H1_1139_1159_pass_3.nc,20220926H1,3,3,inclusive_abl,8.26,14.49,multiple,multiple,
+P3_20220926H1_1219_1244_pass_4.nc,20220926H1,4,4,exclusive,23.39,38.00,single,single,
+P3_20220926H1_1219_1244_pass_4.nc,20220926H1,4,4,inclusive,23.39,38.00,single,single,
+P3_20220926H1_1219_1244_pass_4.nc,20220926H1,4,4,inclusive_abl,7.55,38.00,single,single,
+P3_20220926H1_1245_1311_pass_5.nc,20220926H1,5,5,exclusive,36.98,50.49,single,single,
+P3_20220926H1_1245_1311_pass_5.nc,20220926H1,5,5,inclusive,36.98,50.49,single,single,
+P3_20220926H1_1245_1311_pass_5.nc,20220926H1,5,5,inclusive_abl,5.40,50.49,single,single,
+P3_20220927H1_0960_1024_pass_0.nc,20220927H1,0,0,exclusive,10.15,11.88,single,single,
+P3_20220927H1_0960_1024_pass_0.nc,20220927H1,0,0,inclusive,6.64,11.88,single,single,
+P3_20220927H1_0960_1024_pass_0.nc,20220927H1,0,0,inclusive_abl,2.51,11.88,single,single,
+P3_20220927H1_1025_1056_pass_1.nc,20220927H1,1,1,exclusive,3.11,10.38,single,single,
+P3_20220927H1_1025_1056_pass_1.nc,20220927H1,1,1,inclusive,3.11,10.38,single,single,
+P3_20220927H1_1025_1056_pass_1.nc,20220927H1,1,1,inclusive_abl,3.11,10.38,single,single,
+P3_20220927H1_1116_1143_pass_2.nc,20220927H1,2,2,exclusive,,,partial,single,no limits entered
+P3_20220927H1_1116_1143_pass_2.nc,20220927H1,2,2,inclusive,6.27,7.91,partial,single,
+P3_20220927H1_1116_1143_pass_2.nc,20220927H1,2,2,inclusive_abl,1.38,7.91,partial,single,
+P3_20220927H1_1143_1208_pass_3.nc,20220927H1,3,3,exclusive,,,single,single,no limits entered
+P3_20220927H1_1143_1208_pass_3.nc,20220927H1,3,3,inclusive,15.50,20.46,single,single,
+P3_20220927H1_1143_1208_pass_3.nc,20220927H1,3,3,inclusive_abl,3.55,20.46,single,single,
+P3_20220927H1_1207_1234_pass_4.nc,20220927H1,4,4,exclusive,,,partial,single,no limits entered
+P3_20220927H1_1207_1234_pass_4.nc,20220927H1,4,4,inclusive,1.25,6.05,partial,single,
+P3_20220927H1_1207_1234_pass_4.nc,20220927H1,4,4,inclusive_abl,0.53,6.05,partial,single,
+P3_20220927H1_1234_1251_pass_5.nc,20220927H1,5,5,exclusive,14.91,17.49,single,single,
+P3_20220927H1_1234_1251_pass_5.nc,20220927H1,5,5,inclusive,11.25,20.13,single,single,
+P3_20220927H1_1234_1251_pass_5.nc,20220927H1,5,5,inclusive_abl,9.26,20.13,single,single,
+P3_20221007H1_2140_2229_pass_0.nc,20221007H1,0,0,exclusive,,,none,none,flight not in version
+P3_20221007H1_2140_2229_pass_0.nc,20221007H1,0,0,inclusive,,,none,none,flight not in version
+P3_20221007H1_2140_2229_pass_0.nc,20221007H1,0,0,inclusive_abl,,,none,none,flight not in version
+P3_20221007H1_2229_2248_pass_1.nc,20221007H1,1,1,exclusive,,,none,none,flight not in version
+P3_20221007H1_2229_2248_pass_1.nc,20221007H1,1,1,inclusive,,,none,none,flight not in version
+P3_20221007H1_2229_2248_pass_1.nc,20221007H1,1,1,inclusive_abl,,,none,none,flight not in version
+P3_20221007H1_2310_2333_pass_2.nc,20221007H1,2,2,exclusive,,,none,none,flight not in version
+P3_20221007H1_2310_2333_pass_2.nc,20221007H1,2,2,inclusive,,,none,none,flight not in version
+P3_20221007H1_2310_2333_pass_2.nc,20221007H1,2,2,inclusive_abl,,,none,none,flight not in version
+P3_20221007H1_2333_2357_pass_3.nc,20221007H1,3,3,exclusive,,,none,none,flight not in version
+P3_20221007H1_2333_2357_pass_3.nc,20221007H1,3,3,inclusive,,,none,none,flight not in version
+P3_20221007H1_2333_2357_pass_3.nc,20221007H1,3,3,inclusive_abl,,,none,none,flight not in version
+P3_20221007H1_2415_2438_pass_4.nc,20221007H1,4,4,exclusive,,,none,none,flight not in version
+P3_20221007H1_2415_2438_pass_4.nc,20221007H1,4,4,inclusive,,,none,none,flight not in version
+P3_20221007H1_2415_2438_pass_4.nc,20221007H1,4,4,inclusive_abl,,,none,none,flight not in version
+P3_20221007H1_2438_2510_pass_5.nc,20221007H1,5,5,exclusive,,,none,none,flight not in version
+P3_20221007H1_2438_2510_pass_5.nc,20221007H1,5,5,inclusive,,,none,none,flight not in version
+P3_20221007H1_2438_2510_pass_5.nc,20221007H1,5,5,inclusive_abl,,,none,none,flight not in version
+P3_20221008H1_2359_2424_pass_0.nc,20221008H1,0,0,exclusive,,,single,single,no limits entered
+P3_20221008H1_2359_2424_pass_0.nc,20221008H1,0,0,inclusive,,,single,single,no limits entered
+P3_20221008H1_2359_2424_pass_0.nc,20221008H1,0,0,inclusive_abl,28.88,35.93,single,single,
+P3_20221008H1_2424_2437_pass_1.nc,20221008H1,1,1,exclusive,30.08,32.15,multiple,single,
+P3_20221008H1_2424_2437_pass_1.nc,20221008H1,1,1,inclusive,30.08,32.15,multiple,single,
+P3_20221008H1_2424_2437_pass_1.nc,20221008H1,1,1,inclusive_abl,28.77,32.15,multiple,single,
+P3_20221008H1_2439_2457_pass_2.nc,20221008H1,2,2,exclusive,19.90,23.45,multiple,multiple,
+P3_20221008H1_2439_2457_pass_2.nc,20221008H1,2,2,inclusive,11.28,23.45,multiple,multiple,
+P3_20221008H1_2439_2457_pass_2.nc,20221008H1,2,2,inclusive_abl,3.24,23.45,multiple,multiple,
+P3_20221008H1_2457_2524_pass_3.nc,20221008H1,3,3,exclusive,,,multiple,single,no limits entered
+P3_20221008H1_2457_2524_pass_3.nc,20221008H1,3,3,inclusive,38.72,48.21,multiple,single,
+P3_20221008H1_2457_2524_pass_3.nc,20221008H1,3,3,inclusive_abl,22.00,48.21,multiple,single,

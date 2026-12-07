@@ -1,0 +1,53 @@
+# Central configuration for eyewall-analysis-testing.
+# All options for run.py live here; edit values rather than code.
+
+paths:
+  # read-only inputs (old locations)
+  metadata_dir: /Users/ethanmurray/backup-full-2025-07-27/all-research/data-creation-winter-2026/data-metadata
+  radial_legs_dir: /Users/ethanmurray/backup-full-2025-07-27/all-research/data-creation-winter-2026/data-all-radial-legs
+  crl_dir: /Users/ethanmurray/backup-full-2025-07-27/all-research/data-creation-winter-2026/data-crl
+  tcradar_dir: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-old/tcradar-updated
+  old_eyewall_dir: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-old
+  old_full_tcradar_dir: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-full-tc-radar
+  # old code/notes, read-only reference for phase 1 seeding
+  old_limits_py: /Users/ethanmurray/files-research-postdoc/code/eyewall-old/eyewall-analysis-exploratory/eyewall_metadata_crl_limits.py
+  old_case_flags_txt: /Users/ethanmurray/files-research-postdoc/code/eyewall-old/eyewall-analysis-exploratory/eyewall-analysis-case-by-case.txt
+  # outputs (new work only)
+  data_out: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-testing
+  figs_out: /Users/ethanmurray/files-research-postdoc/figures/eyewall-analysis-testing
+
+tdr:
+  product: swath          # swath | merge
+  field: dbz              # dbz | vmax
+  dbz_cutoff: 20.0        # dBZ, Hazelton-style eyewall edge
+
+crl:
+  limits_version: inclusive   # inclusive | exclusive | inclusive_abl
+  limits_csv: crl_eyewall_limits.csv   # lives in the code folder (version-controlled)
+
+slopes:
+  crl_height_range_m: [0, 3000]
+  tdr_height_range_km: [2, 5]          # CRL comparison; use [2, 8] for climatology
+  tdr_height_range_km_climatology: [2, 8]
+  units: dr_dz_km_per_km               # stored convention
+
+fit:
+  types: [linear]          # linear | exponential (z = a*exp(b*r))
+  criterion: aic
+
+# Documented, user-reviewed differences between the CSV (current hard-coded script) and the old pickle.
+# The old eyewall_limits.pkl (Mar 18) predates the last edit of the limits script (Mar 19).
+# User confirmed the current script value (24.74) is correct.
+limits_known_differences:
+  - {flight: P3_20210821H2_2157_2232_pass_0.nc, column: "eyewall limits inclusive, inner", csv: 24.74, old_pickle: 20.51}
+
+eyewall_flags:
+  include: [single, partial, multiple]
+
+full_tcradar:
+  testtype: cat15          # cat5 | cat35 | cat15 | cat12
+  polar_r_km: 1
+  polar_az_deg: 2
+
+phases:
+  run: [0, 1]                 # which phases run.py executes
