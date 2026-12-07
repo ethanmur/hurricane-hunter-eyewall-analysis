@@ -81,10 +81,38 @@ rh_plots:                  # recreation of tcradar-radius-height-slopes-fit[-mer
   overlay_old_fit: true    # thin dotted line = old pickle's fit, to see by eye whether new and old agree
   fit_range_source: old_reference   # fit height range used for the drawn lines (2-5 km as in the old figures)
 
+ams:                       # recreation of the 2026 Tropical AMS poster figures
+  # figures use the settings that made the poster (old_reference above) so differences come from corrections only
+  goes_dir: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-old/goes/
+  goes_helpers_dir: /Users/ethanmurray/files-research-postdoc/code/aew-analysis/analysis   # read-only import
+  old_plot_module_dir: /Users/ethanmurray/files-research-postdoc/code/eyewall-old/eyewall-tropical-ams  # read-only (GOES plotting)
+  dpi: 300
+  cases:
+    ian:
+      composite_leg: P3_20220926H1_1245_1311_pass_5.nc   # old hard-coded index 79 (TDR case 428)
+      flight_id: 20220926H1
+      inbound_leg: P3_20220926H1_1219_1244_pass_4.nc     # old indices 151/152 (cloud heights), 78/79 (edges)
+      outbound_leg: P3_20220926H1_1245_1311_pass_5.nc
+      goes_file: OR_ABI-L2-MCMIPF-M6_G16_s20222691200208_e20222691209527_c20222691210016.nc
+      lons: [-87.5, -77.5]
+      lats: [14, 24]
+      fl_file: P3_20220926H1_processed.nc
+      title: Ian, 9/26/22
+      crl_power_min_db: -40
+    grace:
+      composite_leg: P3_20210818H1_2423_2442_pass_5.nc   # old hard-coded index 5 (TDR case 238)
+      flight_id: 20210818H1
+      goes_file: OR_ABI-L2-MCMIPF-M6_G16_s20212310000205_e20212310009524_c20212310010030.nc
+      lons: [-90, -80]
+      lats: [15, 25]
+      fl_file: P3_20210818H1_processed.nc
+      title: Grace, 8/18/21
+      crl_power_min_db: -30
+
 full_tcradar:
   testtype: cat15          # cat5 | cat35 | cat15 | cat12
   polar_r_km: 1
   polar_az_deg: 2
 
 phases:
-  run: [0, 1, 2, '3a', '3b']                 # which phases run.py executes
+  run: [0, 1, 2, '3a', '3b', 3]                 # which phases run.py executes

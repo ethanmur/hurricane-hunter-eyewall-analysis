@@ -6,7 +6,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import pandas as pd
-from helpers import io, limits, build, leg_plots, rh_plots
+from helpers import io, limits, build, leg_plots, rh_plots, ams_data, ams_figs, ams_cases
 
 #%%
 cfg = io.load_config()
@@ -204,3 +204,71 @@ def phase3b(cfg):
 
 if '3b' in phases:
     phase3b(cfg)
+
+
+def phase3(cfg):
+    """Recreate the AMS poster figures.
+
+    Run twice for the statistics figures: on the OLD pickles (checks the plotting code against the poster) and on the
+    REBUILT table (corrected data). Case-study figures use the rebuilt table. Settings are the poster's (old_reference).
+    """
+    import warnings
+    warnings.simplefilter('ignore')
+    base = os.path.join(cfg['paths']['figs_out'], 'ams-poster')
+    base_old = base + '-old-data-replication'
+    dpi = cfg['ams']['dpi']
+    new, old = ams_data.new_table(cfg), ams_data.old_table(cfg)
+    rows = []
+
+    def save(fig, folder, name):
+        os.makedirs(folder, exist_ok=True)
+        fig.savefig(os.path.join(folder, name), dpi=dpi, bbox_inches='tight')
+        plt_close(fig)
+
+    def plt_close(fig):
+        import matplotlib.pyplot as plt
+        plt.close(fig)
+
+    for tag, d, folder in (('old data', old, base_old), ('rebuilt', new, base)):
+        for tdrtype in ('dbz', 'vmax'):
+            fig, ax, st = ams_figs.direct_slope_comparisons(d, tdrtype, 'swath')
+            save(fig, folder, f'crl_vs_tdr_{tdrtype}_slopes.png')
+            rows.append({'figure': f'crl_vs_tdr_{tdrtype}_slopes', 'data': tag, **st})
+        for pi, param in enumerate(['intensity (kt)', 'intensity change (kt/day, -12h to 12h)', 'surface p (hpa)',
+                                    'intensity change (hpa/day, -12h to 12h)', 'shearmag (kt)', 'sheardir (degrees)']):
+            fig, ax, st = ams_figs.slopes_vs_params(d, param)
+            save(fig, os.path.join(folder, 'crl-only-fits'), f'{pi}.png')
+            rows.append({'figure': f'crl-only-fits/{pi} ({param})', 'data': tag, **st})
+        for pi, param in enumerate(['crl eyewall start', 'tdr swath dbz eyewall start', 'tdr swath vmax eyewall start']):
+            fig, ax, st = ams_figs.slopes_vs_rmw(d, param)
+            save(fig, os.path.join(folder, 'crl-only-fits'), f'{pi + 6}.png')
+            rows.append({'figure': f'crl-only-fits/{pi + 6} ({param})', 'data': tag, **st})
+        fig, ax, st = ams_figs.slopes_vs_quadrant(d, 'dbz', 'merge')
+        save(fig, folder, '6.png')
+        for q, v in st.items():
+            rows.append({'figure': f'6.png quadrant {q}', 'data': tag, **v})
+        fig, ax, st = ams_figs.environment_bars(d)
+        save(fig, folder, 'environment.png')
+        rows.append({'figure': 'environment.png', 'data': tag, 'n_legs': st['legs']})
+        print(f'  statistics figures done ({tag})')
+
+    # case studies (rebuilt table only)
+    for case in cfg['ams']['cases']:
+        for name, fn in (('composites', ams_cases.rh_composite), ('crl_slopes', ams_cases.crl_slopes)):
+            save(fn(cfg, new, case), base, f'{name}_{case}.png')
+        if 'inbound_leg' in cfg['ams']['cases'][case]:
+            save(ams_cases.cross_sections(cfg, new, case), base, f'cross_sections_{case}.png')
+        try:
+            save(ams_cases.goes_figure(cfg, case), base, f'goes_{case}.png')
+        except Exception as e:
+            print(f'  GOES figure for {case} skipped: {type(e).__name__}: {e}')
+        print(f'  case study figures done ({case})')
+
+    res = pd.DataFrame(rows)
+    out = os.path.join(cfg['paths']['data_out'], 'ams_recreation_stats.csv')
+    res.to_csv(out, index=False)
+    print(f'stats: {out}')
+
+
+if 3 in phases:
+    phase3(cfg)
