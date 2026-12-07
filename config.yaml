@@ -12,6 +12,9 @@ paths:
   # old code/notes, read-only reference for phase 1 seeding
   old_limits_py: /Users/ethanmurray/files-research-postdoc/code/eyewall-old/eyewall-analysis-exploratory/eyewall_metadata_crl_limits.py
   old_case_flags_txt: /Users/ethanmurray/files-research-postdoc/code/eyewall-old/eyewall-analysis-exploratory/eyewall-analysis-case-by-case.txt
+  # old TC-RADAR files the CRL-matched composites were built from (header info for rh plots; read-only)
+  tcradar_header_swath: /Users/ethanmurray/backup-full-2025-07-27/research/data/tc-radar/tc_radar_v3k_2020_2022_xy_rel_swath_ships.nc
+  tcradar_header_merge: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-old/tcradar-updated/tc_radar_v3m_2020_2024_xy_rel_merge_ships.nc
   # outputs (new work only)
   data_out: /Users/ethanmurray/files-research-postdoc/data/eyewall-analysis-testing
   figs_out: /Users/ethanmurray/files-research-postdoc/figures/eyewall-analysis-testing
@@ -20,6 +23,10 @@ tdr:
   product: swath          # swath | merge
   field: dbz              # dbz | vmax
   dbz_cutoff: 20.0        # dBZ, Hazelton-style eyewall edge
+  edge_height_range_km: [0, 12]   # heights searched for edges (slope fits use slopes.*)
+  radius_height_files:    # read-only composites in paths.old_eyewall_dir (CRL-matched cases)
+    swath: tcradar_radius_height_1km_2deg.nc
+    merge: tcradar_radius_height_1km_2deg_merge.nc
 
 crl:
   limits_version: inclusive   # inclusive | exclusive | inclusive_abl
@@ -35,6 +42,12 @@ fit:
   types: [linear]          # linear | exponential (z = a*exp(b*r))
   criterion: aic
 
+# Slope-fit settings that produced the old (AMS) results; phase 2 reproduces them for the diff gate
+# regardless of the working values in `slopes:` above.
+old_reference:
+  crl_height_range_m: [0, 3500]
+  tdr_height_range_km: [2, 5]
+
 # Documented, user-reviewed differences between the CSV (current hard-coded script) and the old pickle.
 # The old eyewall_limits.pkl (Mar 18) predates the last edit of the limits script (Mar 19).
 # User confirmed the current script value (24.74) is correct.
@@ -44,10 +57,34 @@ limits_known_differences:
 eyewall_flags:
   include: [single, partial, multiple]
 
+leg_plots:
+  mode: all                # sample | all
+  sample_legs:             # first-review legs: old-figure comparison, weak, degenerate dBZ, vertical vmax, 24.74 km leg
+    - P3_20210818H1_2250_2310_pass_2.nc
+    - P3_20210819H1_2150_2205_pass_0.nc
+    - P3_20220920H1_1028_1054_pass_1.nc
+    - P3_20210829H1_1818_1901_pass_0.nc
+    - P3_20210821H2_2157_2232_pass_0.nc
+  xlim_km: [0, 100]
+  dpi: 150
+  product: swath           # composite whose edges/fits are drawn
+  intensity_bounds_kt: [64, 96]    # < 64 TS or weaker; 64-95 cat 1-2; >= 96 cat 3-5
+  vt_caps_ms: {weak: 30, cat12: 45, cat35: 75}
+  w_caps_ms: {weak: 2.5, cat12: 5, cat35: 10}
+  tdr_fit_ranges_km: [[2, 5], [2, 8]]
+  fit_colors: ['black', 'limegreen']   # one per range above (white/black halos added for contrast)
+  crl_power_range_db: {'2021': [-30, -10], '2022': [-40, -10]}
+
+rh_plots:                  # recreation of tcradar-radius-height-slopes-fit[-merge] (2x2 composites)
+  products: [swath, merge]
+  dpi: 150
+  overlay_old_fit: true    # thin dotted line = old pickle's fit, to see by eye whether new and old agree
+  fit_range_source: old_reference   # fit height range used for the drawn lines (2-5 km as in the old figures)
+
 full_tcradar:
   testtype: cat15          # cat5 | cat35 | cat15 | cat12
   polar_r_km: 1
   polar_az_deg: 2
 
 phases:
-  run: [0, 1]                 # which phases run.py executes
+  run: [0, 1, 2, '3a', '3b']                 # which phases run.py executes
